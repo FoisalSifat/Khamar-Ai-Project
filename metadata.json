@@ -1,0 +1,8 @@
+
+{
+  "name": "খামার (Khamar)",
+  "description": "A Grameen Digital Farming Assistant for livestock farmers in Bangladesh, providing AI diagnostic help, vet finders, and farm management tools.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
